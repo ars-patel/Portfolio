@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, lazy, Suspense, useCallback } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { AnimatePresence } from "framer-motion";
 import { roles } from "./../constant/store";
 
 const Lightning = lazy(() => import("../components/ui/Lightning"));
@@ -115,7 +115,7 @@ const Hero = () => {
               </div>
             </a>
             <a
-              href="https://res.cloudinary.com/db8pzpi7i/image/upload/v1767334908/CV_ARS_LJIET_ttcrms.pdf"
+              href="https://res.cloudinary.com/db8pzpi7i/image/upload/v1782044356/Ars_Patel_Resume_1_hrb6gc.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 px-5 py-2 sm:px-6 sm:py-2.5 border border-purple-500 hover:bg-purple-600 hover:text-white text-purple-400 text-sm sm:text-base rounded-lg transition duration-300"
