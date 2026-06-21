@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState, lazy, Suspense, useCallback } from "react";
-import { AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { roles } from "./../constant/store";
 
 const Lightning = lazy(() => import("../components/ui/Lightning"));
